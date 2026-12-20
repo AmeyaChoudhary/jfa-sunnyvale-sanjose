@@ -171,7 +171,7 @@ function renderArticles(){
 }
 
 /* ---------- events ---------- */
-const TYPE_LABEL = { session: "Court watching", workshop: "Workshop", policy: "Policy", collab: "Collaboration", deadline: "Deadline" };
+const TYPE_LABEL = { session: "Courtwatching", workshop: "Workshop", deadline: "Deadline" };
 function renderEvents(){
   const list = document.getElementById("event-list");
   const empty = document.getElementById("events-empty");
@@ -199,11 +199,20 @@ function renderCalendar(){
 }
 
 /* ---------- photo wells ---------- */
+/* Each photo is either a filename string or { src, alt, caption }. */
 function renderPhotos(id, photos, placeholder){
   const host = document.getElementById(id);
   if (!host) return;
   if (photos && photos.length) {
-    host.innerHTML = photos.map(src => `<img src="${src}" alt="" loading="lazy">`).join("");
+    const esc = t => String(t || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    host.classList.toggle("feature", photos.length >= 5);
+    host.innerHTML = photos.map(p => {
+      const ph = typeof p === "string" ? { src: p } : p;
+      return `<figure class="shot">
+        <img src="${esc(ph.src)}" alt="${esc(ph.alt)}" loading="lazy">
+        ${ph.caption ? `<figcaption>${esc(ph.caption)}</figcaption>` : ""}
+      </figure>`;
+    }).join("");
   } else {
     host.innerHTML = `<div class="ph">${placeholder}</div><div class="ph">${placeholder}</div><div class="ph">${placeholder}</div>`;
   }

@@ -39,13 +39,13 @@ window.JFA = {
   /* ----------------------------------------------------------
      EVENTS. The calendar starts empty on purpose. Add events
      like the commented example. type is one of:
-     "session" | "workshop" | "policy" | "collab" | "deadline"
+     "session" | "workshop" | "deadline"
      ---------------------------------------------------------- */
   events: [
     /*
     {
       type: "session",
-      title: "Court watching at the Hall of Justice",
+      title: "Courtwatching at the Hall of Justice",
       date: "2026-09-12",           // YYYY-MM-DD
       time: "9:00 AM",              // optional, "" to hide
       location: "San Jose",         // optional, "" to hide
@@ -71,7 +71,7 @@ window.JFA = {
     {
       title: "What I saw at a Tuesday arraignment",
       author: "Firstname Lastname",
-      category: "Case notes",       // e.g. Case notes, Policy, Spotlight
+      category: "Case notes",       // e.g. Case notes, Spotlight
       date: "2026-10-02",
       excerpt: "One or two sentences that make someone want to read it.",
       url: "",                      // link to the full piece
@@ -87,67 +87,75 @@ window.JFA = {
   officers: [
     {
       name: "Erica Knapp",
-      role: "Founder / Chapter President",
-      grade: "10th Grade",
-      school: "Homestead High School",
-      photo: "assets/img/officer-erica.jpg",
-      bio: "Hey! I'm Erica and I'm excited to be your Chapter President! I love court watching and I'm so so excited to meet everyone! My favorite part of court watching is getting to implement ethics in a system that largely goes unseen, and help people treated unfairly by the court system. Outside of JFA, I love mock trial, writing, reading, history, and my frog Gilbert!",
-    },
-    {
-      name: "Sufee Kathane",
-      role: "Chapter Vice President",
+      role: "Chapter President",
       grade: "11th Grade",
       school: "Homestead High School",
-      photo: "assets/img/officer-sufee.jpg",
-      bio: "Hey everyone, I'm Sufee Kathane! At school, I'm a member of Model UN, Mock Trial, and FBLA. I also love reading, fencing, and board games. If you'd ever like to talk, let's chat!",
-    },
-    {
-      name: "Aditi Roy",
-      /* Note: the bio says Research Coordinator, the old site said
-         Research Specialist. Edit this line whenever it settles. */
-      role: "Secretary / Research Specialist",
-      grade: "10th Grade",
-      school: "Evergreen Valley High School",
-      photo: "assets/img/officer-aditi.jpg",
-      bio: "Hi everyone! My name is Aditi, and I'll be your Secretary and Research Coordinator at JFA! If you need any help writing, or have any book recommendations, don't hesitate to reach out to me!",
+      photo: "assets/img/officer-erica.jpg",
+      bio: "Hello! I'm Erica and I'm proud to be your Chapter President! I love law, history, and politics, and I'm so excited to meet all prospective courtwatchers! My favorite part of courtwatching is getting to explain legal terms to new interns and watching the legal process play out. I love baking, writing, and my fish! Feel free to email me to chat!",
     },
     {
       name: "Christine Ngo",
-      role: "Onboarding Specialist",
-      grade: "10th Grade",
+      role: "Vice President",
+      grade: "11th Grade",
       school: "Evergreen Valley High School",
       photo: "assets/img/officer-christine.jpg",
-      bio: "Hi, my name is Christine, and I'm the onboarding specialist for this chapter. I'm a student eager to learn more about the legal field, and to pursue criminal or business law. I'm excited to serve as an officer in this court watching internship! A couple of facts about me: I enjoy watching thrillers and playing golf.",
+      bio: "Hi, my name is Christine, and I'm one of your vice presidents for this chapter. I'm a student eager to learn more about the legal field and to pursue criminal or business law. I'm excited to serve as an officer in this courtwatching internship! Some facts about me: I enjoy watching thrillers and playing golf.",
     },
     {
-      name: "Jiyun Yun",
-      role: "Social Media Manager",
+      name: "Aditi Roy",
+      role: "Vice President",
+      grade: "11th Grade",
+      school: "Evergreen Valley High School",
+      photo: "assets/img/officer-aditi.jpg",
+      bio: "My name is Aditi Roy and I'm a junior at Evergreen Valley High School. Being an advocate for the people in my community and making a difference is incredibly important to me. I love reading and watching 2000s movies, so if you have any recs or need help with anything, please don't hesitate to contact me!",
+    },
+    {
+      name: "Anushka Raghuram",
+      role: "Secretary / Research Coordinator",
       grade: "10th Grade",
-      school: "Leland High School",
-      photo: "assets/img/officer-jiyun.jpg",
-      bio: "My name is Jiyun, and I'm a sophomore in high school who is interested in law, leadership, and public speaking! I want to build my experiences in the legal field in high school and meet new people who share the same interests as me. I'm excited to be working with the other officers for this chapter!",
+      school: "Homestead High School",
+      photo: "assets/img/officer-anushka.jpg",
+      bio: "Hi! My name is Anushka, and I'll be your Secretary and Research Coordinator at this chapter! I love reading, writing, and cats, so please don't hesitate to reach out to me if you have any questions!",
+    },
+    {
+      name: "Sion Lee",
+      role: "Onboarding Specialist",
+      grade: "12th Grade",
+      school: "Homestead High School",
+      photo: "assets/img/officer-sion.jpg",
+      bio: "My name is Sion Lee, and I'm a senior at Homestead High School! I love learning about how laws are interpreted and the ways they shape and impact society. Outside of school, you can usually find me crocheting, reading, playing food, or eating buldak.",
     },
   ],
 
   /* ----------------------------------------------------------
-     OUR WORK. Add accomplishments over time. Photos: put files
-     in assets/img/ and list the filenames; empty list shows a
-     tasteful placeholder instead of a broken image.
+     OUR WORK. Photos: put files in assets/img/ and list them
+     below. An empty list shows a tasteful placeholder instead
+     of a broken image.
      ---------------------------------------------------------- */
   work: {
+    /* Each photo: src (file in assets/img/) and alt (describes
+       the picture for screen readers). Optional: caption, a short
+       label shown under it. The first photo is shown large. */
     workshopPhotos: [
-      /* "assets/img/workshop-2026-fall.jpg", */
+      { src: "assets/img/event-presenting.jpg",     alt: "Five students stand at the front of a meeting room, presenting beside a screen of their slides" },
+      { src: "assets/img/event-guest-attorney.jpg", alt: "A guest speaker addresses the room beside a slide introducing his legal background" },
+      { src: "assets/img/event-group.jpg",          alt: "Four attendees stand together in front of a screen showing the Justice For All logo" },
+      { src: "assets/img/event-students.jpg",       alt: "Three students stand beside a screen showing the Justice For All logo" },
+      { src: "assets/img/event-guest-1.jpg",        alt: "A guest stands smiling in front of a screen showing the Justice For All logo" },
+      { src: "assets/img/event-guest-2.jpg",        alt: "A guest stands in front of a screen showing the Justice For All logo" },
     ],
     pastEventPhotos: [
-      /* "assets/img/event-name.jpg", */
+      { src: "assets/img/event-group.jpg",          alt: "Four attendees stand together in front of a screen showing the Justice For All logo" },
+      { src: "assets/img/event-presenting.jpg",     alt: "Five students stand at the front of a meeting room, presenting beside a screen of their slides" },
+      { src: "assets/img/event-guest-attorney.jpg", alt: "A guest speaker addresses the room beside a slide introducing his legal background" },
     ],
   },
 
-  /* Video shown on the Court Watching page. This is the same
+  /* Video shown on the Courtwatching page. This is the same
      educational short film the old chapter site embedded. */
   video: {
     youtubeId: "26sxAYCAdMg",
     title: "The Court Watchers",
-    credit: "A short film about court watching. Played from YouTube.",
+    credit: "A short film about courtwatching. Played from YouTube.",
   },
 };
